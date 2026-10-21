@@ -1,0 +1,320 @@
+/* ==========================================================================
+   HOSTINGER THEMED SERVER RENEWAL SUSPENSION OVERLAY
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html:has(#server-renewal-overlay),
+body:has(#server-renewal-overlay),
+body.sr-lock-scroll {
+  overflow: hidden !important;
+  height: 100vh !important;
+  width: 100vw !important;
+}
+
+#server-renewal-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 2147483647 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  background-color: #f8f9fe !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+  color: #37286A !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  -webkit-font-smoothing: antialiased !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+#server-renewal-overlay * {
+  box-sizing: border-box !important;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+/* --------------------------------------------------------------------------
+   Hostinger Header Navigation
+   -------------------------------------------------------------------------- */
+.hi-header {
+  background-color: #36344C !important;
+  height: 64px !important;
+  width: 100% !important;
+  flex-shrink: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+.hi-header-container {
+  max-width: 1240px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 32px !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+}
+
+.hi-logo-group {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  text-decoration: none !important;
+  cursor: default !important;
+}
+
+.hi-logo-svg {
+  width: 22px !important;
+  height: 22px !important;
+  fill: #ffffff !important;
+  display: block !important;
+}
+
+.hi-logo-text {
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.1em !important;
+  color: #ffffff !important;
+  text-transform: uppercase !important;
+}
+
+.hi-nav-links {
+  display: flex !important;
+  align-items: center !important;
+  gap: 28px !important;
+  list-style: none !important;
+}
+
+.hi-nav-item a {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  opacity: 0.9 !important;
+  transition: opacity 0.2s ease, color 0.2s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+.hi-nav-item a:hover {
+  opacity: 1 !important;
+  color: #d1c4f5 !important;
+}
+
+.hi-login-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  padding: 6px 14px !important;
+  border-radius: 6px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  transition: background 0.2s ease !important;
+}
+
+.hi-login-btn:hover {
+  background: rgba(255, 255, 255, 0.16) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Main Content Area
+   -------------------------------------------------------------------------- */
+.hi-main-wrap {
+  flex: 1 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  padding: 56px 0 !important;
+}
+
+.hi-main-container {
+  max-width: 1240px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 32px !important;
+  display: grid !important;
+  grid-template-columns: 1.15fr 0.85fr !important;
+  align-items: center !important;
+  gap: 48px !important;
+}
+
+/* Left Content Column */
+.hi-content-col {
+  display: flex !important;
+  flex-direction: column !important;
+  text-align: left !important;
+}
+
+.hi-domain {
+  font-size: clamp(32px, 4vw, 44px) !important;
+  font-weight: 700 !important;
+  color: #37286A !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.02em !important;
+  margin-bottom: 12px !important;
+  word-break: break-word !important;
+}
+
+.hi-headline {
+  font-size: clamp(20px, 2.2vw, 25px) !important;
+  font-weight: 700 !important;
+  color: #37286A !important;
+  line-height: 1.3 !important;
+  letter-spacing: -0.01em !important;
+  margin-bottom: 16px !important;
+}
+
+.hi-subtext {
+  font-size: 15px !important;
+  color: #8896A4 !important;
+  line-height: 1.6 !important;
+  max-width: 580px !important;
+  margin-bottom: 32px !important;
+}
+
+.hi-next-title {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: #37286A !important;
+  letter-spacing: -0.01em !important;
+  margin-bottom: 18px !important;
+}
+
+/* Action Cards Grid */
+.hi-cards-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 20px !important;
+  width: 100% !important;
+}
+
+.hi-card {
+  background: #ffffff !important;
+  border: 1px solid #e3e6f0 !important;
+  border-radius: 12px !important;
+  padding: 24px 22px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  min-height: 175px !important;
+  box-shadow: 0 4px 14px rgba(47, 28, 106, 0.03) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.hi-card:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 24px rgba(47, 28, 106, 0.07) !important;
+}
+
+.hi-card-title {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: #37286A !important;
+  margin-bottom: 8px !important;
+  line-height: 1.35 !important;
+  letter-spacing: -0.01em !important;
+}
+
+.hi-card-desc {
+  font-size: 13.5px !important;
+  color: #8896A4 !important;
+  line-height: 1.55 !important;
+  margin-bottom: 20px !important;
+  flex-grow: 1 !important;
+  font-weight: 400 !important;
+}
+
+.hi-card-link {
+  color: #8969E1 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  cursor: pointer !important;
+  transition: color 0.2s ease !important;
+}
+
+.hi-card-link:hover {
+  color: #7252c8 !important;
+  text-decoration: underline !important;
+}
+
+/* Right Illustration Column */
+.hi-illust-col {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  position: relative !important;
+}
+
+.hi-illust-img {
+  width: 100% !important;
+  max-width: 480px !important;
+  height: auto !important;
+  object-fit: contain !important;
+  mix-blend-mode: multiply !important;
+  display: block !important;
+  filter: contrast(1.02) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 991px) {
+  .hi-main-container {
+    grid-template-columns: 1fr !important;
+    gap: 36px !important;
+    padding: 24px 20px !important;
+  }
+  
+  .hi-illust-col {
+    order: -1 !important;
+  }
+
+  .hi-illust-img {
+    max-width: 320px !important;
+  }
+
+  .hi-nav-links .hi-nav-hide-mobile {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .hi-header-container {
+    padding: 0 16px !important;
+  }
+
+  .hi-cards-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .hi-domain {
+    font-size: 28px !important;
+  }
+
+  .hi-headline {
+    font-size: 20px !important;
+  }
+
+  .hi-subtext {
+    font-size: 14px !important;
+  }
+}
